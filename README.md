@@ -9,6 +9,7 @@ This project focuses on cleaning and preparing a raw dataset by handling missing
 - Jupyter Notebook
 
 ## 📸 Screenshots
+![pivottables](pivottables.png)
 ![Dashboard](Dashboard.png)
 
 ## 🚀 Features
